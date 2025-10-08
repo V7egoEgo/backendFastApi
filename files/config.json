@@ -1,0 +1,20 @@
+{
+  "project": "Backend API",
+  "version": "1.0.0",
+  "description": "API для отправки форм в Telegram",
+  "endpoints": [
+    "/tgMessage",
+    "/quickContact",
+    "/docs",
+    "/redoc"
+  ],
+  "features": [
+    "Валидация форм",
+    "Отправка в Telegram",
+    "Быстрая связь",
+    "Автоматическая очистка телефона"
+  ],
+  "created": "2024-01-13",
+  "status": "active"
+}
+
